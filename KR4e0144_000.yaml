@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4e0144/krp/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書集部六
+  hash: sha256:859be96469d41da55102a3ac10450a959c78b164b3aa3213a08844c2a3407181
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4e0144_WYG_000-1a, image: WYG1260/WYG1260-0001a.png}
+body:
+  text: 胡文敬集别集類五明提要臣等謹案胡文敬集三卷明胡居仁撰居仁有易象抄已著録居仁本從吳與弼逰而醇正篤實乃過其師逺甚其學以治心飬性為本以經世宰物為用以主忠信為先以求放心為要史稱薛瑄之後惟居仁一人而已居仁病學者撰述繁蕪嘗謂朱子注參同契隂符經皆可不作故易傳春秋傳外於經書皆不輕為之注講授之語亦惟居業録一編詩文尤罕是集乃其門人余祜網羅散失而成雖中多少作然近裏著已皆粹然儒者之言不似其師吳與弼書動稱夢見孔子也乾隆四十六年十月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:cf9aa317285ea3d84551a7c025c492649e678beee4295f9fa2a8623c08a4cb6b
+metadata:
+  title: 胡文敬集
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-25 00:22:01.909380'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR4e0144/KR4e0144_000.txt
+hash: sha256:5f478c1d4eee69c70b88b60dfe34c883b5f1a58a784832066dffc99460714562
